@@ -190,6 +190,10 @@ python3 scripts/record-demo.py 8231               # de demo opnieuw opnemen
 - Notities staan uit vanaf 12×12: zestien tekens in een vakje van twintig pixels is niet te lezen.
 - Klanten in vrij spelen hebben vaste wensen uit de ontgrendelde ketens, zonder eigen verhaallijn.
 
+## Gerelateerde projecten
+
+- [ionic-team/capacitor](https://github.com/ionic-team/capacitor) — de standaardroute om een webapp als echte Android-/iOS-app te verpakken (plugins, splashscreen, live updates). De Android-versie hier gebruikt een eigen WebView-schil; Capacitor is het alternatief zodra er meer native nodig is.
+
 ## Licentie
 
 Alle rechten voorbehouden.
